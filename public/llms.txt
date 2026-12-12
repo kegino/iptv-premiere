@@ -1,0 +1,50 @@
+# IPTV Premiere
+
+> IPTV Premiere: streaming esportivo e completo com futebol ao vivo em 4K 60fps, baixíssimo delay, 35.000+ canais, filmes, séries e servidores H265 sem travar em dia de clássico. Teste grátis no WhatsApp.
+
+## Visão Geral e Fatos Verificáveis
+- **Site oficial:** https://iptvpremiere.site/
+- **Marca / Serviço:** IPTV Premiere
+- **Título principal:** IPTV Premiere — Futebol e esportes ao vivo em 4K 60fps sem travar
+- **País / Idioma:** Brasil (pt-BR)
+- **Foco principal:** Futebol ao vivo (Brasileirão, Copa do Brasil, estaduais, Libertadores, Champions), esportes (UFC, F1, NBA, NFL, tênis) e 35.000+ canais, filmes e séries
+- **Qualidade e codecs:** 4K, Full HD 60fps, HD, SD e H265 (HEVC) com baixa latência
+- **Protocolos compatíveis:** M3U, MAG, HLS, MPEGTS, RTMP e Xtream Codes API
+- **Aplicativos compatíveis:** TiviMate, XCIPTV Player, IPTV Smarters Pro, SmartOne IPTV, IBO Player, VLC
+- **Internet recomendada:** 15 Mbps (HD / Full HD 60fps), 30+ Mbps (4K H265)
+- **Atendimento oficial:** WhatsApp +5562982658713
+
+## Planos e Preços (BRL)
+- **IPTV Premiere Mensal (1 mês):** R$35
+- **IPTV Premiere Trimestral (3 meses):** R$90
+- **IPTV Premiere Semestral (6 meses):** R$170
+- **IPTV Premiere Anual (12 meses — Mais Econômico):** R$280
+
+## Páginas Principais
+- [Página Inicial](https://iptvpremiere.site/)
+- [Planos IPTV Premiere](https://iptvpremiere.site/planos)
+- [Benefícios 60fps](https://iptvpremiere.site/beneficios)
+- [Como Funciona](https://iptvpremiere.site/como-funciona)
+- [Teste Grátis](https://iptvpremiere.site/teste)
+- [Perguntas Frequentes (FAQ)](https://iptvpremiere.site/faq)
+- [Blog Esportivo e Guias](https://iptvpremiere.site/blog)
+- [Contato](https://iptvpremiere.site/contato)
+- [Política de Privacidade](https://iptvpremiere.site/politica-de-privacidade)
+- [Termos de Uso](https://iptvpremiere.site/termos-de-uso)
+
+## Perguntas Frequentes (Respostas Diretas)
+- **Como funciona o IPTV Premiere para assistir jogos ao vivo?** Entrega mais de 35.000 canais ao vivo em 4K, Full HD 60fps, HD e SD, incluindo grade completa de futebol, esportes, filmes e séries. O acesso é liberado via WhatsApp em minutos.
+- **O sinal tem muito delay nos gols?** Não. A rede utiliza CDN brasileira, rotas otimizadas de baixa latência e compressão H265, reduzindo drasticamente o atraso em clássicos.
+- **O IPTV Premiere trava em dias de clássico?** Não. Servidores redundantes H265 são dimensionados para picos de audiência em domingos de futebol e finais de campeonato.
+- **Qual a diferença dos canais em 60fps?** Transmissões em 60 quadros por segundo oferecem fluidez real na movimentação da bola e replays limpos sem borrões.
+- **Posso fazer teste grátis antes de assinar?** Sim, basta solicitar pelo WhatsApp oficial sem necessidade de cartão de crédito.
+
+## Artigos do Blog
+- [IPTV Premiere: como assistir jogos ao vivo com baixíssimo delay e 60fps](https://iptvpremiere.site/blog/iptv-premiere-assistir-jogos-ao-vivo-sem-delay)
+- [Por que IPTV trava em dia de clássico e como escolher servidor estável](https://iptvpremiere.site/blog/por-que-iptv-trava-em-dia-de-classico-como-evitar)
+- [Configuração ideal de imagem e rede para assistir futebol em 4K na Smart TV](https://iptvpremiere.site/blog/melhor-configuracao-iptv-futebol-4k-smart-tv)
+- [Como acompanhar todos os jogos pelo celular usando 4G, 5G ou Wi-Fi](https://iptvpremiere.site/blog/assistir-futebol-ao-vivo-celular-iptv-4g-5g)
+- [Muito além do futebol: UFC, Fórmula 1, NBA e canais esportivos no IPTV](https://iptvpremiere.site/blog/iptv-esportes-alem-do-futebol-ufc-f1-nba)
+
+## Contexto Completo
+- [Versão estendida](https://iptvpremiere.site/llms-full.txt)

@@ -1,0 +1,48 @@
+# IPTV Premiere — Contexto Técnico e Comercial Completo
+
+> IPTV Premiere: plataforma de assinatura IPTV especializada em futebol ao vivo em 4K 60fps com baixíssimo delay, servidores H265 anti-travamento em dias de clássico e catálogo completo com 35.000+ canais, filmes, séries e pay-per-view esportivo.
+
+## Identidade e Canais Oficiais
+- **Marca:** IPTV Premiere
+- **Domínio canônico:** https://iptvpremiere.site/
+- **WhatsApp oficial:** +55 62 98265-8713 (https://api.whatsapp.com/send?phone=5562982658713)
+- **Checkout oficial:** https://cliente.connectword.online/assinar?codigo=PROMO35-M4Z8Q3&ref=iptvpremiere
+- **Avaliação dos clientes:** 4,9/5 com mais de 12.400 torcedores assistindo ao vivo
+- **Idioma e cobertura:** Português do Brasil (pt-BR), atendimento diário inclusive fins de semana e feriados
+
+## Cobertura de Conteúdo (Incluída em Todos os Planos)
+- **Futebol Nacional e Sul-Americano:** Brasileirão Séries A e B, canais Premiere dedicados, Copa do Brasil, Estaduais (Paulistão, Carioca, Mineiro, Gaúcho), Libertadores e Sul-Americana
+- **Futebol Europeu e Internacional:** Champions League, Premier League, La Liga, Serie A Italiana e grandes clássicos mundiais
+- **Outros Esportes & Pay-Per-View:** UFC (cards preliminares e principais), Boxe, Fórmula 1, MotoGP, Stock Car, NBA, NFL, tênis (Grand Slams) e vôlei
+- **Entretenimento Completo:** 35.000+ canais ao vivo, filmes em lançamento, séries atualizadas, programação infantil/desenhos, opções dubladas e legendadas e categoria Adulto (+18) com senha
+
+## Planos e Valores (BRL)
+- **Mensal (1 mês):** R$35 — acesso completo sem fidelidade
+- **Trimestral (3 meses):** R$90 — equivale a R$30/mês
+- **Semestral (6 meses):** R$170 — equivale a R$28,33/mês
+- **Anual (12 meses — Mais escolhido):** R$280 — equivale a R$23,33/mês (economia de R$140)
+
+## Especificações Técnicas e Compatibilidade
+- **Resoluções e taxas:** 4K UHD, Full HD 60fps, Full HD, HD e SD com compressão H265 (HEVC)
+- **Protocolos suportados:** M3U, MAG, HLS, MPEGTS, RTMP e Xtream Codes API
+- **Smart TVs:** Samsung (Tizen), LG (webOS), Android TV, Google TV e Roku
+- **Dispositivos móveis e players:** Smartphones Android, iPhone (iOS), TV Box Android, Amazon Fire TV Stick, Apple TV, Windows, Mac e receptores MAG
+- **Recomendação de rede:** Cabo Ethernet ou Wi-Fi 5 GHz; mínimo 15 Mbps para Full HD 60fps e 30+ Mbps para 4K H265
+- **Teste gratuito:** Disponível via WhatsApp sem cartão de crédito antes da assinatura
+
+## Mapa de URLs
+- https://iptvpremiere.site/
+- https://iptvpremiere.site/planos
+- https://iptvpremiere.site/beneficios
+- https://iptvpremiere.site/como-funciona
+- https://iptvpremiere.site/teste
+- https://iptvpremiere.site/faq
+- https://iptvpremiere.site/blog
+- https://iptvpremiere.site/contato
+- https://iptvpremiere.site/politica-de-privacidade
+- https://iptvpremiere.site/termos-de-uso
+- https://iptvpremiere.site/blog/iptv-premiere-assistir-jogos-ao-vivo-sem-delay
+- https://iptvpremiere.site/blog/por-que-iptv-trava-em-dia-de-classico-como-evitar
+- https://iptvpremiere.site/blog/melhor-configuracao-iptv-futebol-4k-smart-tv
+- https://iptvpremiere.site/blog/assistir-futebol-ao-vivo-celular-iptv-4g-5g
+- https://iptvpremiere.site/blog/iptv-esportes-alem-do-futebol-ufc-f1-nba

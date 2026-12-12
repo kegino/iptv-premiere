@@ -1,0 +1,153 @@
+@import "tailwindcss" source(none);
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/space-grotesk";
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-whatsapp: var(--whatsapp);
+  --color-whatsapp-foreground: var(--whatsapp-foreground);
+  --color-lime-accent: var(--accent);
+
+  --shadow-glow: 0 18px 50px -14px rgba(34, 197, 94, 0.45);
+  --shadow-lime: 0 0 0 1px rgba(163, 230, 53, 0.45), 0 22px 60px -18px rgba(163, 230, 53, 0.35);
+  --shadow-card: 0 14px 40px -20px rgba(0, 0, 0, 0.75);
+}
+
+/* Night Stadium Emerald & Floodlight Lime Dark Mode */
+:root {
+  --radius: 0.75rem;
+
+  --background: #05110b;
+  --foreground: #f2fbf5;
+
+  --card: #0c1f15;
+  --card-foreground: #f2fbf5;
+
+  --popover: #091810;
+  --popover-foreground: #f2fbf5;
+
+  /* Vibrant broadcast emerald */
+  --primary: #22c55e;
+  --primary-foreground: #03140a;
+
+  --secondary: #102a1c;
+  --secondary-foreground: #f2fbf5;
+
+  --muted: #11291c;
+  --muted-foreground: #9bb8a8;
+
+  /* Electric floodlight lime */
+  --accent: #a3e635;
+  --accent-foreground: #05110b;
+
+  --destructive: #ef4444;
+  --destructive-foreground: #fef2f2;
+
+  --border: rgba(163, 230, 53, 0.2);
+  --input: rgba(163, 230, 53, 0.22);
+  --ring: rgba(163, 230, 53, 0.55);
+
+  --whatsapp: #16a34a;
+  --whatsapp-foreground: #ffffff;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+  html {
+    scroll-behavior: smooth;
+    background-color: #05110b;
+  }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    letter-spacing: -0.025em;
+  }
+  ::selection {
+    background: rgba(163, 230, 53, 0.35);
+    color: #f2fbf5;
+  }
+}
+
+@utility container-page {
+  width: 100%;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+  max-width: 82rem;
+}
+
+@utility stadium-card {
+  background: linear-gradient(165deg, rgba(16, 42, 28, 0.88) 0%, rgba(12, 31, 21, 0.96) 100%);
+  border: 1px solid rgba(163, 230, 53, 0.2);
+  box-shadow: var(--shadow-card);
+}
+
+@utility scoreboard-panel {
+  background: linear-gradient(180deg, rgba(12, 31, 21, 0.92) 0%, rgba(6, 20, 13, 0.96) 100%);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(163, 230, 53, 0.28);
+  box-shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.9), inset 0 1px 0 rgba(163, 230, 53, 0.2);
+}
+
+@utility stadium-pitch-stripes {
+  background-image: repeating-linear-gradient(
+    90deg,
+    rgba(34, 197, 94, 0.03) 0px,
+    rgba(34, 197, 94, 0.03) 72px,
+    transparent 72px,
+    transparent 144px
+  );
+}
+
+@utility gradient-text {
+  background: linear-gradient(95deg, #22c55e 0%, #a3e635 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@utility tabular-score {
+  font-variant-numeric: tabular-nums;
+}
