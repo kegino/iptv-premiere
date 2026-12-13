@@ -6,7 +6,7 @@ export const WHATSAPP_PHONE = "5562982658713";
 export const WHATSAPP_DISPLAY = "+55 62 98265-8713";
 
 export const CHECKOUT_URL =
-  "https://cliente.connectword.online/assinar?codigo=PROMO35-M4Z8Q3&ref=iptvpremiere";
+  "https://cliente.connectword.online/assinar?codigo=PROMO35-M4Z8Q3&ref=kegino&site=iptvpremiere";
 
 export function whatsappUrl(keyword: string = "IPTV Premiere"): string {
   const message = `Olá, gostaria de saber mais sobre ${keyword}`;

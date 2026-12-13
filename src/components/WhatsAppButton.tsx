@@ -1,5 +1,6 @@
 import { WhatsAppIcon } from "./WhatsAppIcon";
 import { whatsappUrl } from "@/lib/whatsapp";
+import { rewriteAttendantUrl, useAttendant } from "@/lib/attendant";
 import { cn } from "@/lib/utils";
 
 interface Props {
@@ -43,9 +44,11 @@ export function WhatsAppButton({
   className,
   ariaLabel,
 }: Props) {
+  const attendant = useAttendant();
+  const resolvedHref = rewriteAttendantUrl(href ?? whatsappUrl(keyword), attendant);
   return (
     <a
-      href={href ?? whatsappUrl(keyword)}
+      href={resolvedHref}
       target="_blank"
       rel="noopener noreferrer"
       aria-label={ariaLabel ?? `${label} via WhatsApp`}

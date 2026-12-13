@@ -13,6 +13,7 @@ import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
+import { AttendantSync } from "@/components/AttendantSync";
 import { SITE_NAME, SITE_URL } from "@/lib/seo";
 import { WHATSAPP_PHONE } from "@/lib/whatsapp";
 
@@ -185,6 +186,7 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       <div className="flex min-h-dvh flex-col">
+        <AttendantSync />
         <SiteHeader />
         <main id="main" className="flex-1">
           <Outlet />
