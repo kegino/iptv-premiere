@@ -72,7 +72,7 @@ export function SiteHeader() {
               width={40}
               height={40}
               decoding="async"
-              className="size-10 shrink-0 drop-shadow-[0_0_14px_rgba(34,197,94,0.45)]"
+              className="size-10 shrink-0 drop-shadow-[0_0_14px_rgba(34,197,94,0.45)] transition-transform duration-200 hover:scale-105"
             />
             <span className="flex flex-col leading-none">
               <span className="text-lg font-extrabold uppercase tracking-tight text-[#F2FBF5]">

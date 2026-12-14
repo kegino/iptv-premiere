@@ -18,7 +18,7 @@ export function SiteFooter() {
               height={40}
               loading="lazy"
               decoding="async"
-              className="size-10"
+              className="size-10 transition-transform duration-200 hover:scale-105 drop-shadow-sm"
             />
             <span className="text-xl font-extrabold uppercase tracking-tight text-[#F2FBF5]">
               IPTV <span className="text-[#A3E635]">Premiere</span>
