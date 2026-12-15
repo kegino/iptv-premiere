@@ -63,7 +63,6 @@ export function SiteHeader() {
           <Link
             to="/"
             className="flex items-center gap-2.5 font-display text-xl font-bold tracking-tight"
-            aria-label="IPTV Premiere — Página Inicial"
           >
             <img
               src="/logo.webp"
