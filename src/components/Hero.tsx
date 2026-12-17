@@ -79,15 +79,9 @@ export function Hero() {
 
         {/* Social Proof */}
         <div className="mt-7 flex flex-col items-center gap-1.5">
-          <div className="flex items-center gap-1" aria-label="Avaliação 4,9 de 5 estrelas">
-            {Array.from({ length: 5 }).map((_, i) => (
-              <Star key={i} className="size-4 fill-[#A3E635] text-[#A3E635]" aria-hidden="true" />
-            ))}
-            <span className="ml-2 font-display font-bold tabular-score text-[#F2FBF5]">4,9/5</span>
-          </div>
+          
           <p className="text-sm text-[#9BB8A8]">
-            Mais de <strong className="text-[#F2FBF5]">12.400 torcedores</strong> assistindo ao vivo no IPTV Premiere
-          </p>
+            2 telas simultâneas inclusas e teste grátis de 4 horas sem cartão</p>
         </div>
 
         {/* 4-Cell Broadcast Scoreboard Stats Bar */}

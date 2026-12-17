@@ -38,9 +38,9 @@ export const PLANS: Plan[] = [
   {
     id: "trimestral",
     name: "Trimestral",
-    price: "R$90",
+    price: "R$100",
     period: "3 meses de acesso completo",
-    monthlyNote: "Equivale a R$30/mês • Economize R$15",
+    monthlyNote: "Equivale a R$33,33/mês • Economize R$5",
     keyword: "Plano Trimestral IPTV Premiere",
   },
   {
@@ -54,9 +54,9 @@ export const PLANS: Plan[] = [
   {
     id: "anual",
     name: "Anual",
-    price: "R$280",
+    price: "R$300",
     period: "12 meses de acesso completo",
-    monthlyNote: "Equivale a R$23,33/mês • Economize R$140",
+    monthlyNote: "Equivale a R$25,00/mês • Economize R$120",
     keyword: "Plano Anual IPTV Premiere",
     featured: true,
     badge: "Campeão em Economia",

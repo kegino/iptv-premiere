@@ -11,8 +11,8 @@ import {
   ShieldCheck,
   Trophy,
   Tv,
-  Zap,
-} from "lucide-react";
+  Zap
+        } from "lucide-react";
 import { canonicalUrl, pageMeta, SITE_URL } from "@/lib/seo";
 import { Hero } from "@/components/Hero";
 import { SectionHeading } from "@/components/SectionHeading";
@@ -32,23 +32,23 @@ const MATCHDAY_ADVANTAGES = [
   {
     icon: Gauge,
     title: "Baixíssimo delay na hora do gol",
-    desc: "Rotas dedicadas no Brasil e segmentos curtos de buffer para você comemorar cada lance sem spoiler do vizinho ou das notificações.",
-  },
+    desc: "Rotas dedicadas no Brasil e segmentos curtos de buffer para você comemorar cada lance sem spoiler do vizinho ou das notificações."
+        },
   {
     icon: Zap,
     title: "Estável em domingo de clássico",
-    desc: "Servidores H265 redundantes preparados para picos extremos de audiência em finais, derbies e rodadas simultâneas.",
-  },
+    desc: "Servidores H265 redundantes preparados para picos extremos de audiência em finais, derbies e rodadas simultâneas."
+        },
   {
     icon: Tv,
     title: "60fps reais em 4K e Full HD",
-    desc: "Movimento limpo da bola, replays nítidos e som cristalino em Smart TVs, TV Box, Fire Stick, celular e computador.",
-  },
+    desc: "Movimento limpo da bola, replays nítidos e som cristalino em Smart TVs, TV Box, Fire Stick, celular e computador."
+        },
   {
     icon: Headphones,
     title: "Suporte humano no pré-jogo",
-    desc: "Atendimento de verdade no WhatsApp todos os dias — inclusive sábados, domingos e feriados — para configurar ou ajustar seu player.",
-  },
+    desc: "Atendimento de verdade no WhatsApp todos os dias — inclusive sábados, domingos e feriados — para configurar ou ajustar seu player."
+        },
 ];
 
 const CHAMPIONSHIP_CARDS = [
@@ -56,26 +56,26 @@ const CHAMPIONSHIP_CARDS = [
     icon: Trophy,
     badge: "Série A & B",
     title: "Futebol Nacional",
-    desc: "Todas as rodadas do Brasileirão, canais Premiere dedicados, pré-jogo, pós-jogo e análises em 4K e Full HD 60fps.",
-  },
+    desc: "Todas as rodadas do Brasileirão, canais Premiere dedicados, pré-jogo, pós-jogo e análises em 4K e Full HD 60fps."
+        },
   {
     icon: Flame,
     badge: "Mata-Mata",
     title: "Copas & Clássicos",
-    desc: "Copa do Brasil, Libertadores, Sul-Americana, Champions League e grandes clássicos europeus com sinal redundante.",
-  },
+    desc: "Copa do Brasil, Libertadores, Sul-Americana, Champions League e grandes clássicos europeus com sinal redundante."
+        },
   {
     icon: Radio,
     badge: "Multi-Esportes",
     title: "Estaduais & Esportes Extras",
-    desc: "Paulistão, Carioca, Mineiro, Gaúcho, além de UFC pay-per-view, Fórmula 1, NBA, NFL, tênis e vôlei ao vivo.",
-  },
+    desc: "Paulistão, Carioca, Mineiro, Gaúcho, além de UFC pay-per-view, Fórmula 1, NBA, NFL, tênis e vôlei ao vivo."
+        },
   {
     icon: Film,
     badge: "35.000+ Opções",
     title: "Cinema & Séries nos Intervalos",
-    desc: "Catálogo sob demanda renovado toda semana com lançamentos, séries completas, infantis, dublados, legendados e Adulto (+18).",
-  },
+    desc: "Catálogo sob demanda renovado toda semana com lançamentos, séries completas, infantis, dublados, legendados e Adulto (+18)."
+        },
 ];
 
 const KICKOFF_STEPS = [
@@ -83,20 +83,20 @@ const KICKOFF_STEPS = [
     step: "01",
     tag: "Antes do apito inicial",
     title: "Peça o teste antes do jogo",
-    desc: "Clique no botão do WhatsApp e receba seu acesso de teste grátis sem cartão, pronto para validar a estabilidade na sua internet.",
-  },
+    desc: "Clique no botão do WhatsApp e receba seu acesso de teste grátis sem cartão, pronto para validar a estabilidade na sua internet."
+        },
   {
     step: "02",
     tag: "Em menos de 5 minutos",
     title: "Instale na TV ou celular em minutos",
-    desc: "Enviamos o passo a passo ilustrado para Smart TV Samsung, LG, Android TV, TV Box, Fire Stick, Android ou iPhone (M3U, HLS, MAG).",
-  },
+    desc: "Enviamos o passo a passo ilustrado para Smart TV Samsung, LG, Android TV, TV Box, Fire Stick, Android ou iPhone (M3U, HLS, MAG)."
+        },
   {
     step: "03",
     tag: "Bola rolando em 60fps",
     title: "Comemore cada gol sem atraso",
-    desc: "Curta todos os jogos ao vivo em 4K 60fps com baixíssimo delay e suporte humano sempre à disposição no WhatsApp.",
-  },
+    desc: "Curta todos os jogos ao vivo em 4K 60fps com baixíssimo delay e suporte humano sempre à disposição no WhatsApp."
+        },
 ];
 
 export const Route = createFileRoute("/")({
@@ -105,8 +105,8 @@ export const Route = createFileRoute("/")({
       title: TITLE,
       description: DESCRIPTION,
       path: "/",
-      image: "/og-image.webp",
-    }),
+      image: "/og-image.webp"
+        }),
     links: [
       { rel: "canonical", href: canonicalUrl("/") },
       { rel: "preload", as: "image", href: heroBg, fetchpriority: "high" } as any,
@@ -122,17 +122,11 @@ export const Route = createFileRoute("/")({
           brand: { "@type": "Brand", name: "IPTV Premiere" },
           description: DESCRIPTION,
           image: `${SITE_URL}/og-image.webp`,
-          aggregateRating: {
-            "@type": "AggregateRating",
-            ratingValue: "4.9",
-            bestRating: "5",
-            reviewCount: "12410",
-          },
           offers: {
             "@type": "AggregateOffer",
             priceCurrency: "BRL",
             lowPrice: "35",
-            highPrice: "280",
+            highPrice: "300",
             offerCount: PLANS.length,
             url: `${SITE_URL}/planos`,
             availability: "https://schema.org/InStock",
@@ -142,11 +136,11 @@ export const Route = createFileRoute("/")({
               price: p.price.replace(/[^\d]/g, ""),
               priceCurrency: "BRL",
               url: `${SITE_URL}/planos`,
-              availability: "https://schema.org/InStock",
-            })),
-          },
-        }),
-      },
+              availability: "https://schema.org/InStock"
+        }))
+        }
+        })
+        },
       {
         type: "application/ld+json",
         children: JSON.stringify({
@@ -155,10 +149,10 @@ export const Route = createFileRoute("/")({
           mainEntity: HOME_FAQ.map((f) => ({
             "@type": "Question",
             name: f.q,
-            acceptedAnswer: { "@type": "Answer", text: f.a },
-          })),
-        }),
-      },
+            acceptedAnswer: { "@type": "Answer", text: f.a }
+        }))
+        })
+        },
       {
         type: "application/ld+json",
         children: JSON.stringify({
@@ -169,14 +163,14 @@ export const Route = createFileRoute("/")({
             "@type": "ListItem",
             position: i + 1,
             url: `${SITE_URL}/blog/${p.slug}`,
-            name: p.title,
-          })),
+            name: p.title
+        }))
+        })
+        },
+    ]
         }),
-      },
-    ],
-  }),
-  component: Index,
-});
+  component: Index
+        });
 
 function Index() {
   return (
